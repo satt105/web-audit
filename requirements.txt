@@ -1,0 +1,6 @@
+dnspython>=2.8.0
+Nuitka[all]>=4.0.8
+python-whois>=0.9.6
+rich>=15.0.0
+cryptography>=47.0.0
+tldextract>=5.3.1
